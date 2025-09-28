@@ -1,0 +1,39 @@
+# IDE and editor files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.DS_Store
+
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build artifacts
+build/
+dist/
+out/
+
+# Log files
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Operating system files
+Thumbs.db
+
+# Test coverage reports
+coverage/
+
+# Compiled files
+*.pyc
+__pycache__/
+
+# Temporary files
+*.tmp
+temp/

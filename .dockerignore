@@ -1,0 +1,18 @@
+# Arquivos desnecessários para o build Docker
+*.md
+.git
+.gitignore
+.dockerignore
+
+# Binários compilados localmente
+stress-test
+stress-test.exe
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
