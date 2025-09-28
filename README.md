@@ -1,30 +1,42 @@
-# Stress Test CLI 
+# Stress Test CLI
 
 [![Go Version](https://img.shields.io/badge/Go-1.22+-blue.svg)](https://golang.org)
 [![Docker](https://img.shields.io/badge/Docker-Supported-blue.svg)](https://docker.com)
 
-Um sistema CLI robusto em Go para realizar testes de carga (stress testing) em serviços web com suporte a concorrência configurável e relatórios detalhados.
+### Sistema CLI para Testes de Carga
 
-### Build Local
-```bash
-git clone https://github.com/Luuan11/stress-test-go.git
-cd stress-test-go
-go build -o stress-test ./cmd/api
+### 💬 Sobre: 
+Ferramenta de linha de comando que permite testar a performance de APIs e serviços web realizando múltiplas requisições simultâneas e gerando relatórios detalhados com:
+```plaintext
+- Tempo total de execução
+- Quantidade de requests realizados
+- Distribuição de códigos de status HTTP (200, 404, 500, etc.)
+- Requests por segundo (RPS)
+- Erros de conexão/timeout
 ```
 
-#### Teste Básico
-```bash
-./stress-test --url=https://httpbin.org/get --requests=100 --concurrency=5
+### ✨ Executando:
+
+#### Via Docker (Recomendado):
+```shell
+❯ docker run --rm ghcr.io/luuan11/stress-test --url=https://httpbin.org/get --requests=100 --concurrency=10
 ```
 
-#### Teste de Alta Carga
-```bash
-./stress-test --url=https://api.github.com --requests=5000 --concurrency=50
+#### Via binário local:
+```shell
+❯ ./stress-test --url=https://api.example.com --requests=1000 --concurrency=20
 ```
 
-#### Via Docker
-```bash
-docker run ghcr.io/luuan11/stress-test --url=http://google.com --requests=1000 --concurrency=10
+#### Parâmetros disponíveis:
+```plaintext
+--url         URL do serviço a ser testado (obrigatório)
+--requests    Número total de requests (obrigatório) 
+--concurrency Número de chamadas simultâneas (padrão: 1)
+```
+
+#### Exemplo de uso:
+```plaintext
+./stress-test --url=https://jsonplaceholder.typicode.com/posts/1 --requests=500 --concurrency=15
 ```
 
 ## 📊 Exemplo de Relatório
@@ -73,5 +85,21 @@ stress-test/
 ```bash
 docker build -t stress-test .
 ```
+
+## 🚀 Instalação
+
+    - Clonar repositório 
+    $ git clone https://github.com/Luuan11/stress-test-go.git 
+
+    - Instalar dependências
+    $ go mod tidy
+
+    - Compilar projeto
+    $ go build -o stress-test ./cmd/api
+
+    - Executar
+    $ ./stress-test --help
+
+---
 
 Made with 💜 by [Luan Fernando](https://www.linkedin.com/in/luan-fernando/).
