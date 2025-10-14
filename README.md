@@ -5,6 +5,8 @@
 
 ### Sistema CLI para Testes de Carga
 
+<img width="1920" height="1080" alt="stress" src="https://github.com/user-attachments/assets/9d2785b9-a7a9-467f-a1cc-770cd7bde652" />
+
 ### 💬 Sobre: 
 Ferramenta de linha de comando que permite testar a performance de APIs e serviços web realizando múltiplas requisições simultâneas e gerando relatórios detalhados com:
 ```plaintext
